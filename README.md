@@ -81,7 +81,7 @@ medium_anime, animated_or_drawn, male, human, protagonist, comedy_role, superpow
 
 ### The settings (hyperparameters)
 | Setting | Value | Meaning |
-|---|---|---|---|
+|---|---|---|
 | `FLOOR` | 0.10 | the minimum value a character's belief can get even after a wrong answer|
 | `THRESHOLD` | 0.90 | the belief should be at least >= 0.90 to make a guess |
 | `MAX_QUESTIONS` | 20 | the question limit before the first guess |
