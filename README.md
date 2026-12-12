@@ -155,9 +155,9 @@ DAI311_Project_Finale/
 ---
 
 ## 9. Authors and references
-**Authors:** Haneen Albusaili – Creator – [Han-Alb](github link)
+**Authors:** Haneen Albusaili – Creator
 
 **References:**
-- Self Study Notebooks: [DAI311 Fable Studies](\DAI311_Fable_Studies)
+- Self Study Notebooks: [DAI311_Fable_Studies](\DAI311_Fable_Studies)
 - Libraries: pandas, NumPy, scikit-learn, and Streamlit
 - Dataset Source: ClaudeAI
